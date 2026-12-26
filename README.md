@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://www.linkedin.com/in/tech-michael-wang/](https://www.linkedin.com/in/tech-michael-wang)">
+  <a href="https://www.linkedin.com/in/tech-michael-wang/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/linkedin-light.svg">
@@ -18,7 +18,7 @@
     <strong>LinkedIn</strong>
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="[https://drive.google.com/file/d/1K4mlmQjDHwcjw-bctbgrz2cnoyCnFTe0/view?usp=sharing](https://drive.google.com/file/d/11cwKur1_PCEcUH1Fje5_vZDg6niJEzg0/view?usp=sharing)">
+  <a href="https://drive.google.com/file/d/1K4mlmQjDHwcjw-bctbgrz2cnoyCnFTe0/view?usp=sharing">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/resume-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/resume-light.svg">
